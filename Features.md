@@ -7,7 +7,7 @@
 2. Getting the time-series depends on how the transect was displayed:
     - If you selected a transect file from the `Transects` widget, then click on one of the transects on the map.
     - If you drew your own transect, then click on the `View Time-Series for Drawn Transect` button on the sidebar.
-3. A modal will pop up with content related to the resulting time-series. Read more about the modal contents in the [Time-Series Modal page]().
+3. A modal will pop up with content related to the resulting time-series. Read more about the modal contents in the [Time-Series Modal page](https://github.com/venuswku/data-visualizer/wiki/Time-Series-Modal).
 
 ## Draw Your Own Transect
 1. Select the `Draw My Own Transect` option from the `Transects` widget, which is located on the left sidebar.
